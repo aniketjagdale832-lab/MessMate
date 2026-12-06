@@ -1,0 +1,264 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.login-wrapper {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #e8f9ed, #f5fff7);
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 650px;
+    display: flex;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(0, 80, 40, 0.15);
+}
+
+.login-left {
+    width: 42%;
+    padding: 55px 40px;
+    color: white;
+    background: linear-gradient(145deg, #064e32, #078044);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.brand-icon {
+    font-size: 65px;
+    color: #a6f27c;
+}
+
+.login-left h1 {
+    font-size: 52px;
+    font-weight: 800;
+    margin: 5px 0;
+}
+
+.login-left h1 span {
+    color: #77ed68;
+}
+
+.brand-subtitle {
+    font-size: 18px;
+    margin-bottom: 55px;
+}
+
+.login-left h2 {
+    font-size: 32px;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.features {
+    text-align: left;
+}
+
+.features p {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.features i {
+    color: #80ed68;
+    margin-right: 12px;
+}
+
+.food-icon {
+    font-size: 75px;
+    color: #a6f27c;
+    margin-top: 35px;
+}
+
+.login-right {
+    width: 58%;
+    padding: 65px 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-right h2 {
+    color: #075b39;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #66736d;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.input-group-custom {
+    display: flex;
+    align-items: center;
+    border: 1px solid #cbd5ce;
+    border-radius: 12px;
+    padding: 0 18px;
+    margin-bottom: 22px;
+    height: 60px;
+    transition: 0.3s;
+}
+
+.input-group-custom:focus-within {
+    border-color: #078044;
+    box-shadow: 0 0 0 3px rgba(7, 128, 68, 0.1);
+}
+
+.input-group-custom > i:first-child {
+    color: #078044;
+    font-size: 21px;
+}
+
+.input-group-custom input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 12px;
+    font-size: 16px;
+    background: transparent;
+}
+
+.password-toggle {
+    cursor: pointer;
+    color: #65736b;
+    font-size: 20px;
+}
+
+.login-btn {
+    width: 100%;
+    height: 58px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #087c43, #059653);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: #055d35;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(0, 100, 50, 0.2);
+}
+
+.login-btn i {
+    margin-right: 10px;
+}
+
+.login-error {
+    color: #dc3545;
+    font-size: 14px;
+}
+
+.or-divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    color: #6c757d;
+    font-size: 18px;
+}
+
+.or-divider::before,
+.or-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ced4da;
+}
+
+.demo-box {
+    background: #edfff1;
+    border: 1px solid #a4e8b4;
+    border-radius: 13px;
+    padding: 18px 22px;
+}
+
+.demo-box h5 {
+    color: #087c43;
+    font-weight: bold;
+}
+
+.demo-box h5 i {
+    margin-right: 10px;
+}
+
+.demo-box p {
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+.contact-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #555;
+}
+
+.contact-text span {
+    color: #078044;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .login-wrapper {
+        padding: 15px;
+    }
+
+    .login-container {
+        flex-direction: column;
+    }
+
+    .login-left,
+    .login-right {
+        width: 100%;
+        padding: 35px 25px;
+    }
+
+    .login-left {
+        min-height: 330px;
+    }
+
+    .login-left h1 {
+        font-size: 40px;
+    }
+
+    .brand-subtitle {
+        margin-bottom: 25px;
+    }
+
+    .login-left h2 {
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+
+    .features p {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .food-icon {
+        display: none;
+    }
+
+    .login-right h2 {
+        font-size: 30px;
+    }
+}

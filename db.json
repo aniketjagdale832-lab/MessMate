@@ -1,0 +1,19 @@
+{
+    "Users" : [ 
+        {
+            "id":1,
+            "name":"Aniket jagdale",
+            "email":"aniket@gmail.com",
+            "role":"admin",
+            "password":1234
+             
+        },
+        {
+            "id":2,
+            "name":"Rahul jagdale",
+            "email": "rahul@gmail.com",
+            "role":"user",
+            "password":1111
+        }
+    ]
+}
