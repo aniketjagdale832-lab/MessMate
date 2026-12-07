@@ -1,11 +1,15 @@
 
-import React, { useState } from 'react';
+import React, { useContext, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './Login.css';
+import { AuthContext } from '../contextApi/AuthContextProvider';
 
 const Login = () => {
 
     const navigate = useNavigate();
+
+    const {setUser}  = useContext(AuthContext);
+    
 
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
@@ -31,11 +35,17 @@ const Login = () => {
                 );
 
                 if (user) {
+                    
 
                     if (user.role === 'admin') {
+                        setUser(user);
+                        localStorage.setItem('isLogin', JSON.stringify(user));
                         navigate('/admin');
+
                     }
                     else if (user.role === 'user') {
+                        setUser(user);
+                        localStorage.setItem('isLogin', JSON.stringify(user));
                         navigate('/');
                     }
 
