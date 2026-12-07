@@ -1,19 +1,28 @@
 {
-    "Users" : [ 
-        {
-            "id":1,
-            "name":"Aniket jagdale",
-            "email":"aniket@gmail.com",
-            "role":"admin",
-            "password":1234
-             
-        },
-        {
-            "id":2,
-            "name":"Rahul jagdale",
-            "email": "rahul@gmail.com",
-            "role":"user",
-            "password":1111
-        }
-    ]
+  "Users": [
+    {
+      "id": "1",
+      "name": "Aniket jagdale",
+      "email": "aniket@gmail.com",
+      "role": "admin",
+      "password": 1234
+    },
+    {
+      "id": "2",
+      "name": "Rahul jagdale",
+      "email": "rahul@gmail.com",
+      "role": "user",
+      "password": 1111
+    },
+    {
+      "name": "sagar jagdale",
+      "email": "sagar@gmail.com",
+      "password": 796959,
+      "role": "user",
+      "id": "qGhECXpYMpc"
+    }
+    
+    
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

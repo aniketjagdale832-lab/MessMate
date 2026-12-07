@@ -1,6 +1,6 @@
 
 import React, { useContext, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import './Login.css';
 import { AuthContext } from '../contextApi/AuthContextProvider';
 
@@ -141,7 +141,7 @@ const Login = () => {
                     </div>
 
                     <p className="contact-text">
-                        Don't have an account? <span>Contact Admin</span>
+                        Don't have an account? <span><Link to="/register" style={{textDecoration:"none" ,color:"#078044"}}>Register</Link></span>
                     </p>
 
                 </div>
