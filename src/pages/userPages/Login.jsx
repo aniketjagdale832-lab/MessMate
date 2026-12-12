@@ -1,8 +1,8 @@
-
 import React, { useContext, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import './Login.css';
-import { AuthContext } from '../contextApi/AuthContextProvider';
+import { AuthContext } from '../../contextApi/AuthContextProvider';
+
 
 const Login = () => {
 
@@ -39,13 +39,13 @@ const Login = () => {
 
                     if (user.role === 'admin') {
                         setUser(user);
-                        localStorage.setItem('isLogin', JSON.stringify(user));
+                        localStorage.setItem('loggedIn', JSON.stringify(user));
                         navigate('/admin');
 
                     }
                     else if (user.role === 'user') {
                         setUser(user);
-                        localStorage.setItem('isLogin', JSON.stringify(user));
+                        localStorage.setItem('loggedIn', JSON.stringify(user));
                         navigate('/');
                     }
 

@@ -15,8 +15,8 @@
 
 .login-container {
     width: 100%;
-    max-width: 1100px;
-    min-height: 650px;
+    width: 800px;
+    height: 650px;
     display: flex;
     background: white;
     border-radius: 25px;

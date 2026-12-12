@@ -3,9 +3,9 @@
     {
       "id": "1",
       "name": "Aniket jagdale",
-      "email": "aniket@gmail.com",
+      "email": "aniketjagdale832@gmail.com",
       "role": "admin",
-      "password": 1234
+      "password": 878882
     },
     {
       "id": "2",
@@ -20,9 +20,21 @@
       "password": 796959,
       "role": "user",
       "id": "qGhECXpYMpc"
+    },
+    {
+      "name": "om",
+      "email": "om@gmail.com",
+      "password": 90909,
+      "role": "user",
+      "id": "bG04Wsrf6EA"
+    },
+    {
+      "name": "shyam",
+      "email": "shyam@gmail.com",
+      "password": "234354",
+      "role": "user",
+      "id": "oDLNii0wblY"
     }
-    
-    
   ],
   "$schema": "./node_modules/json-server/schema.json"
 }

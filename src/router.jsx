@@ -1,10 +1,17 @@
 import { Children } from "react";
-import App from "./App";
-import Home from "./userPages/Home";
-import Login from "./userPages/Login";
-import Dashboard from "./adminPages/Dashboard";
 import { createBrowserRouter } from "react-router-dom";
-import Register from "./userPages/Register";
+import Home from "./pages/userPages/Home";
+import Register from "./pages/userPages/Register";
+import Dashboard from "./pages/adminpages/Dashboard";
+import Login from "./pages/userPages/Login";
+import AdminProtected from "./AdminProtected";
+import AdminLayout from "./layouts/AdminLayout";
+import ManageStudent from "./pages/adminPages/ManageStudent";
+import ManageFood from "./pages/adminPages/ManageFood";
+import UserLayout from "./layouts/UserLayout";
+import App from "./App";
+
+
 
 const router = createBrowserRouter([
 
@@ -17,19 +24,40 @@ const router = createBrowserRouter([
                 element:<Home />
             },
             {
-                path:'/login',
-                element:<Login />
-            },
-            {
-                path:'/admin',
-                element:<Dashboard />
-            },
-            {
                 path:'/register',
                 element:<Register />
+            },
+            {
+                path:'/login',
+                element:<Login />
+
+            },
+            {
+               element:<AdminProtected />,
+               children :[
+            
+                    {
+                        path:'/admin',
+                        element:<Dashboard />
+                    }
+                    ,
+                    {
+                        path:'students',
+                        element:<ManageStudent />
+                    },
+                    {
+                        path:'food',
+                        element:<ManageFood />
+                    }
+                ]
+            
             }
         ]
     }
+
+        
+        
+    
 
 ])
 export default router;
