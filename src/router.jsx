@@ -5,11 +5,10 @@ import Register from "./pages/userPages/Register";
 import Dashboard from "./pages/adminpages/Dashboard";
 import Login from "./pages/userPages/Login";
 import AdminProtected from "./AdminProtected";
-import AdminLayout from "./layouts/AdminLayout";
 import ManageStudent from "./pages/adminPages/ManageStudent";
 import ManageFood from "./pages/adminPages/ManageFood";
-import UserLayout from "./layouts/UserLayout";
 import App from "./App";
+import Profile from "./pages/userPages/Profile";
 
 
 
@@ -30,6 +29,11 @@ const router = createBrowserRouter([
             {
                 path:'/login',
                 element:<Login />
+
+            },
+            {
+                path:'/profile',
+                element:<Profile />
 
             },
             {

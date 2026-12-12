@@ -155,7 +155,7 @@ function Register() {
                   </small>
                 </div>
 
-                <button type="submit" className="btn register-btn w-100">
+                <button type="submit" className="register-btn w-100 border-0">
                   Create Account
                   <i className="bi bi-arrow-right ms-2"></i>
                 </button>

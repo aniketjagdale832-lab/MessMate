@@ -8,8 +8,8 @@ const Login = () => {
 
     const navigate = useNavigate();
 
-    const {setUser}  = useContext(AuthContext);
-    
+    const { setUser } = useContext(AuthContext);
+
 
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
@@ -35,7 +35,7 @@ const Login = () => {
                 );
 
                 if (user) {
-                    
+
 
                     if (user.role === 'admin') {
                         setUser(user);
@@ -64,13 +64,16 @@ const Login = () => {
 
             <div className="login-container">
 
-                <div className="login-left">
+                {/* <div className="login-left">
 
                     <div className="brand-icon">
-                        <i className="bi bi-egg-fried"></i>
+                        <img
+                            src="/images/messmate-logo.png"
+                            alt="MessMate Logo"
+                            style={{ width: "200px", height: "65px", objectFit: "contain" }}
+                        />
                     </div>
 
-                    <h1>Mess<span>Mate</span></h1>
                     <p className="brand-subtitle">
                         Smart Mess Management
                     </p>
@@ -87,7 +90,7 @@ const Login = () => {
                         <i className="bi bi-cup-hot-fill"></i>
                     </div>
 
-                </div>
+                </div> */}
 
                 <div className="login-right">
 
@@ -141,7 +144,7 @@ const Login = () => {
                     </div>
 
                     <p className="contact-text">
-                        Don't have an account? <span><Link to="/register" style={{textDecoration:"none" ,color:"#078044"}}>Register</Link></span>
+                        Don't have an account? <span><Link to="/register" style={{ textDecoration: "none", color: "#078044" }}>Register</Link></span>
                     </p>
 
                 </div>
