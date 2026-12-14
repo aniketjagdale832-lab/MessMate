@@ -64,34 +64,6 @@ const Login = () => {
 
             <div className="login-container">
 
-                {/* <div className="login-left">
-
-                    <div className="brand-icon">
-                        <img
-                            src="/images/messmate-logo.png"
-                            alt="MessMate Logo"
-                            style={{ width: "200px", height: "65px", objectFit: "contain" }}
-                        />
-                    </div>
-
-                    <p className="brand-subtitle">
-                        Smart Mess Management
-                    </p>
-
-                    <h2>Good Food<br />Good Mood!</h2>
-
-                    <div className="features">
-                        <p><i className="bi bi-check-circle-fill"></i> Book Your Meals</p>
-                        <p><i className="bi bi-check-circle-fill"></i> Manage Your Plan</p>
-                        <p><i className="bi bi-check-circle-fill"></i> Get Updates</p>
-                    </div>
-
-                    <div className="food-icon">
-                        <i className="bi bi-cup-hot-fill"></i>
-                    </div>
-
-                </div> */}
-
                 <div className="login-right">
 
                     <h2>Welcome Back!</h2>
@@ -143,7 +115,7 @@ const Login = () => {
                         <span>or</span>
                     </div>
 
-                    <p className="contact-text">
+                    <p className="contact-text ">
                         Don't have an account? <span><Link to="/register" style={{ textDecoration: "none", color: "#078044" }}>Register</Link></span>
                     </p>
 
